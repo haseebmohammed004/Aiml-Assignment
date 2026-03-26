@@ -1,0 +1,28 @@
+Assignment (21/03/2026)
+Assignment Name : Build a Text Cleaner
+
+Description: Remove punctuation, lowercase, remove stopwords.
+
+✅ Python Code (Easy)
+import string
+
+stopwords = ["is", "am", "the", "a", "an", "and", "to"]
+
+text = "Hello!!! I am going to the College."
+
+# lowercase
+text = text.lower()
+
+# remove punctuation
+text = text.translate(str.maketrans('', '', string.punctuation))
+
+words = text.split()
+
+# remove stopwords
+clean_words = [w for w in words if w not in stopwords]
+
+clean_text = " ".join(clean_words)
+
+print(clean_text)
+Output
+hello i going college

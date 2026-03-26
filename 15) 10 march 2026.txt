@@ -1,0 +1,33 @@
+Assignment (10/03/2026)
+Assignment Name : Spam Classifier Thinking
+
+Description: Design a spam detection system: features, data needed, possible mistakes.
+
+Answer
+
+Spam classifier is a system used to detect whether a message is spam or not spam using machine learning.
+
+Features 
+Message text
+Sender number
+Links in message
+Keywords like free, win, offer, prize
+Message length
+Data Needed
+Dataset of spam messages
+Dataset of normal messages
+Email / SMS text data
+Large amount of training data
+Output
+Spam
+Not Spam
+Possible Mistakes
+Normal message detected as spam
+Spam message detected as normal
+New spam words not in dataset
+Small dataset can give wrong result
+Short messages difficult to classify
+Example
+
+Input → "Win free mobile now click link"
+Output → Spam

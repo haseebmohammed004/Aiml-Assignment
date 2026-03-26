@@ -1,0 +1,65 @@
+Assignment Name : Student Data Manager
+
+Description: Store data for 5 students using dictionaries, print topper, class average, and assign grades.
+
+ Python Code 
+# Student Data Manager
+
+students = {}
+
+# taking data for 5 students
+for i in range(5):
+    name = input("Enter student name: ")
+    marks = int(input("Enter marks: "))
+    students[name] = marks
+
+# topper
+topper = max(students, key=students.get)
+
+# class average
+average = sum(students.values()) / len(students)
+
+print("\n--- Results ---")
+
+print("Topper:", topper, "-", students[topper])
+print("Class Average:", average)
+
+
+# grade function
+def get_grade(m):
+    if m >= 90:
+        return "A"
+    elif m >= 75:
+        return "B"
+    elif m >= 50:
+        return "C"
+    else:
+        return "Fail"
+
+
+print("\n--- Grades ---")
+
+for name, marks in students.items():
+    print(name, ":", marks, "Grade:", get_grade(marks))
+ Sample Output
+Enter student name: A
+Enter marks: 90
+Enter student name: B
+Enter marks: 70
+Enter student name: C
+Enter marks: 50
+Enter student name: D
+Enter marks: 30
+Enter student name: E
+Enter marks: 80
+
+--- Results ---
+Topper: A - 90
+Class Average: 64.0
+
+--- Grades ---
+A : 90 Grade: A
+B : 70 Grade: C
+C : 50 Grade: C
+D : 30 Grade: Fail
+E : 80 Grade: B

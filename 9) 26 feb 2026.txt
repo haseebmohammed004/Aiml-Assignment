@@ -1,0 +1,47 @@
+Assignment (26/02/2026)
+ Assignment Name : Data Doctor
+
+Description: Clean a dataset by handling missing values, removing duplicates, standardizing text, and explain why cleaning matters.
+
+We will use pandas for cleaning dataset.
+
+ Python Code (Easy Version)
+# Data Doctor
+
+import pandas as pd
+
+# load dataset
+data = pd.read_csv("data.csv")
+
+print("Original Data:")
+print(data)
+
+
+# ---------- Handle missing values ----------
+data = data.fillna(0)
+
+
+# ---------- Remove duplicates ----------
+data = data.drop_duplicates()
+
+
+# ---------- Standardize text ----------
+data["Name"] = data["Name"].str.lower()
+
+
+print("\nCleaned Data:")
+print(data)
+ Example CSV (data.csv)
+Name,Marks,City
+Ali,90,Hyderabad
+Ahmed,80,Delhi
+ali,,Hyderabad
+John,70,Mumbai
+John,70,Mumbai
+
+Why Data Cleaning Matters (Write in assignment)
+Data cleaning removes wrong and missing values.
+It makes dataset accurate.
+It helps in correct analysis.
+Duplicate data can give wrong results.
+Clean data makes machine learning better.

@@ -1,0 +1,37 @@
+Assignment (11/03/2026)
+Assignment Name : Customer Segmentation
+
+Description: Perform K-Means clustering on mall dataset and describe customer groups.
+
+Answer
+
+Customer segmentation means dividing customers into groups based on their behavior like income, age, and spending.
+
+Algorithm Used:
+K-Means Clustering
+
+Dataset Example:
+
+Age
+Income
+Spending score
+
+Customer Groups (Example):
+
+Group 1 – High income, high spending
+These customers buy many products and are important customers.
+
+Group 2 – High income, low spending
+These customers have money but buy less.
+
+Group 3 – Low income, high spending
+These customers spend more even with low income.
+
+Group 4 – Low income, low spending
+These customers buy less products.
+
+Group 5 – Average customers
+Normal income and normal spending.
+
+Conclusion:
+K-Means clustering helps shops understand customers and improve sales.

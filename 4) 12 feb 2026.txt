@@ -1,0 +1,32 @@
+# Smart Input Program
+
+# taking input from user
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+hobby = input("Enter your hobby: ")
+
+# age category using condition
+if age < 13:
+    category = "Child"
+elif age < 20:
+    category = "Teenager"
+elif age < 60:
+    category = "Adult"
+else:
+    category = "Senior"
+
+# personalized message
+print("\n--- Personal Message ---")
+print("Hello", name + "!")
+print("You are", age, "years old and you are a", category + ".")
+print("Your hobby is", hobby + ".")
+print("Keep enjoying your hobby!")
+Enter your name: Haseeb
+Enter your age: 19
+Enter your hobby: Cricket
+
+--- Personal Message ---
+Hello Haseeb!
+You are 19 years old and you are a Teenager.
+Your hobby is Cricket.
+Keep enjoying your hobby!

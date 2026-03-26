@@ -1,0 +1,25 @@
+Assignment (02/03/2026)
+ Assignment Name : ML Idea Generator
+
+Description: Suggest ML problems in college, healthcare, shopping and describe input → output.
+ Answer 
+1. College ML Idea
+Problem: Student performance prediction
+Input → attendance, marks, study hours
+Output → pass / fail prediction
+2. Healthcare ML Idea
+Problem: Disease prediction
+Input → age, symptoms, reports
+Output → disease name / risk level
+3. Shopping ML Idea
+Problem: Product recommendation
+Input → user search, previous orders
+Output → suggested products
+4. Extra Idea
+Problem: Spam message detection
+Input → message text
+Output → spam / not spam
+5. Extra Idea
+Problem: Face attendance system
+Input → camera image
+Output → student name

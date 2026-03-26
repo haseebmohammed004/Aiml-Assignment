@@ -1,0 +1,35 @@
+Assignment (19/03/2026)
+Assignment Name : Mini Project Proposal
+
+Description: 1-page proposal with problem, dataset, algorithm, output.
+
+Answer
+
+Project Title:
+Student Performance Prediction
+
+Problem:
+Predict student marks using study hours.
+
+Dataset:
+Study hours, attendance, marks
+
+Algorithm:
+Linear Regression
+
+Steps:
+
+Collect data
+Clean data
+Train model
+Test model
+Predict marks
+
+Expected Output:
+System predicts marks based on study hours.
+
+Use:
+Helps teachers know student performance.
+
+Conclusion:
+Machine learning can help in education.

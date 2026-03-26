@@ -1,0 +1,38 @@
+ Assignment Name : NumPy Speed Test
+
+Description: Compare Python lists vs NumPy arrays with 1M numbers, measure execution time, write 3 observations.
+
+ Python Code (Easy Version)
+# NumPy Speed Test
+
+import time
+import numpy as np
+
+# ---------- Python List ----------
+start = time.time()
+
+list1 = list(range(1000000))
+list2 = list(range(1000000))
+
+result_list = [a + b for a, b in zip(list1, list2)]
+
+end = time.time()
+
+print("Python list time:", end - start)
+
+
+# ---------- NumPy Array ----------
+start = time.time()
+
+arr1 = np.arange(1000000)
+arr2 = np.arange(1000000)
+
+result_arr = arr1 + arr2
+
+end = time.time()
+
+print("NumPy array time:", end - start)
+ Sample Output (example)
+Python list time: 0.45
+NumPy array time: 0.01
+

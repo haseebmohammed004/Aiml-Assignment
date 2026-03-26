@@ -1,0 +1,48 @@
+Assignment (20/03/2026)
+Assignment Name : Text Challenges
+
+Description: Collect 20 messy sentences and find slang, emoji, typo.
+
+Answer
+
+Messy sentences:
+
+hi broo 😂
+gud mrng
+I am goin home
+lol this is funny
+okkkk
+what r u doing
+thx bro
+omg 😍
+pls send fast
+heyyy
+gud nyt
+I cantt come
+whr r u
+niceeee
+hahaha 😂
+u there
+ok done 👍
+sry late
+come fasttt
+byeee
+
+Problems found:
+
+Slang words
+Emojis
+Spelling mistakes
+Extra letters
+Short forms
+
+Preprocessing needed:
+
+Remove emojis
+Fix spelling
+Convert to lowercase
+Remove extra letters
+Remove punctuation
+
+Conclusion:
+Text must be cleaned before using in ML.

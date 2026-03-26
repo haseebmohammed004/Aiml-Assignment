@@ -1,0 +1,24 @@
+Assignment (12/03/2026)
+Assignment Name : Decision Tree on Paper
+
+Description: Draw a decision tree predicting whether you should play outside.
+
+Answer (Write and draw in notebook)
+
+Decision Tree Example:
+
+            Weather
+           /   |   \
+        Sunny Rainy Cloudy
+        /              \
+   Hot?               Play
+   /   \
+ Yes   No
+ |      |
+NoPlay  Play
+Explanation
+
+If weather is rainy → Do not play
+If weather is cloudy → Play
+If weather is sunny and hot → Do not play
+If weather is sunny and not hot → Play

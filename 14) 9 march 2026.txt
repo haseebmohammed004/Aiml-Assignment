@@ -1,0 +1,24 @@
+Assignment (09/03/2026)
+Assignment Name : House Price Predictor
+
+Description: Train Linear Regression model, predict prices, test with new input.
+
+ Python Code 
+# House Price Predictor
+
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+# dataset (size vs price)
+size = np.array([[500], [700], [900], [1100], [1300]])
+price = np.array([100000, 150000, 180000, 220000, 260000])
+
+# model
+model = LinearRegression()
+model.fit(size, price)
+
+# prediction
+new_size = np.array([[1000]])
+predicted_price = model.predict(new_size)
+
+print("Predicted price:", predicted_price[0])

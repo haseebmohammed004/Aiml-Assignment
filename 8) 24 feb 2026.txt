@@ -1,0 +1,38 @@
+Assignment (24/02/2026)
+Assignment Name : Dataset Detective
+
+Description: Load a dataset, display top rows, find highest value column, count missing values, share 5 insights.
+
+We will use pandas and a sample CSV file.
+
+Python Code (Easy Version)
+# Dataset Detective
+
+import pandas as pd
+
+# load dataset
+data = pd.read_csv("data.csv")
+
+# display top rows
+print("Top 5 rows:")
+print(data.head())
+
+# highest value column (numeric)
+highest_column = data.max(numeric_only=True)
+
+print("\nHighest values in each column:")
+print(highest_column)
+
+# count missing values
+print("\nMissing values:")
+print(data.isnull().sum())
+ Example CSV (data.csv)
+
+Create a file named data.csv
+
+Name,Marks,Age
+A,90,20
+B,80,21
+C,70,19
+D,60,22
+E,,20

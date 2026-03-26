@@ -1,0 +1,36 @@
+Assignment (28/02/2026)
+ Assignment Name : Storytelling with Graphs
+
+Description: Create bar chart, pie chart, histogram and write a short data story.
+
+ Python Code
+# Storytelling with Graphs
+
+import matplotlib.pyplot as plt
+
+marks = [90, 80, 70, 85, 60]
+names = ["A", "B", "C", "D", "E"]
+
+# ----- Bar Chart -----
+plt.bar(names, marks)
+plt.title("Marks Bar Chart")
+plt.show()
+
+
+# ----- Pie Chart -----
+plt.pie(marks, labels=names, autopct='%1.1f%%')
+plt.title("Marks Pie Chart")
+plt.show()
+
+
+# ----- Histogram -----
+plt.hist(marks)
+plt.title("Marks Histogram")
+plt.show()
+
+Short Data Story (Write in assignment)
+Student A has highest marks.
+Most students scored between 70–90.
+Pie chart shows marks distribution.
+Histogram shows marks range clearly.
+Overall performance of class is good.
